@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA — Premium Artisan Coffee & Roastery</title>
+    <meta name="description" content="Experience premium luxury coffee, roasted with passion and served with precision. Cinematic scroll-driven coffee experience.">
+    <meta name="google-site-verification" content="google588d2d5734185134">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- GLASSMORPHIC NAVIGATION -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand-logo">
+                <span class="brand-symbol">⦿</span>
+                <span class="brand-text">AURA <span class="brand-sub">ROASTERS</span></span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#hero" class="nav-item active">Home</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#signature" class="nav-item">Signatures</a>
+                <a href="#process" class="nav-item">Process</a>
+                <a href="#gallery" class="nav-item">Gallery</a>
+                <a href="#menu-preview" class="nav-item">Menu</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#signature" class="btn btn-outline">Explore Menu</a>
+                <a href="#location" class="btn btn-primary">Visit Us</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===================================================================
+             SECTION 1: HERO — SCROLL-DRIVEN VIDEO (HERO VID)
+             =================================================================== -->
+        <section class="hero-scroll-container" id="hero">
+            <div class="hero-sticky-frame">
+
+                <!-- Preloader -->
+                <div class="preloader-overlay" id="frame-preloader">
+                    <div class="preloader-content">
+                        <span class="preloader-title">LOADING CINEMATIC EXPERIENCE</span>
+                        <div class="preloader-bar-bg">
+                            <div class="preloader-bar" id="preloader-progress"></div>
+                        </div>
+                        <span class="preloader-text" id="preloader-status">0%</span>
+                    </div>
+                </div>
+
+                <!-- Scroll-Driven Video Element -->
+                <video id="hero-video" src="hero vid/hero section vid new.mp4" muted playsinline preload="auto"></video>
+
+                <!-- Vignette edge shadow -->
+                <div class="hero-vignette"></div>
+
+                <!-- Initial Text (Vanishes slowly as scrolling starts) -->
+                <div class="hero-initial-title" id="hero-initial-title">
+                    <span>AURA COFFEE</span>
+                </div>
+
+                <!-- Text overlay (fades in as video completes) -->
+                <div class="hero-overlay">
+                    <div class="hero-content-box" id="hero-content">
+                        <span class="hero-tag">// ARTISAN CRAFTED</span>
+                        <h1 class="hero-title">Crafted One Cup<br>at a Time</h1>
+                        <p class="hero-subtitle">Experience premium coffee, roasted with passion and served with precision.</p>
+                        <div class="hero-btn-group">
+                            <a href="#signature" class="btn btn-primary">Explore Menu <span>→</span></a>
+                            <a href="#location" class="btn btn-outline">Visit Us</a>
+                        </div>
+                    </div>
+
+                    <div class="scroll-prompt" id="scroll-prompt">
+                        <div class="mouse-wheel"></div>
+                        <span>SCROLL TO DISCOVER</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             SECTION 2: ABOUT & ANIMATED COUNTERS
+             =================================================================== -->
+        <section class="section about-section" id="about">
+            <div class="container grid grid-2 align-center">
+                <div class="about-img-box reveal-left">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80" alt="Master Coffee Roaster" loading="lazy">
+                    <div class="about-badge">
+                        <span class="badge-num">100%</span>
+                        <span class="badge-text">Single-Origin Arabica</span>
+                    </div>
+                </div>
+
+                <div class="about-text-box reveal-right">
+                    <span class="section-tag">// OUR STORY</span>
+                    <h2 class="section-title">REDIFINING THE LUXURY COFFEE EXPERIENCE</h2>
+                    <p class="lead-text">Founded in pursuit of absolute perfection, AURA combines sustainable bean sourcing with scientific roasting precision to create unforgettable coffee moments.</p>
+                    <p class="body-text">Every bean is harvested at peak ripeness from high-altitude volcanic soils, hand-sorted, and roasted in small micro-batches. Our minimalist roastery is designed as a sanctuary for mindful coffee tasting.</p>
+                    
+                    <!-- Animated Counters Grid -->
+                    <div class="counters-grid" id="counters-container">
+                        <div class="counter-card">
+                            <h3 class="counter-num" data-target="12">0</h3>
+                            <span class="counter-label">Years of Experience</span>
+                        </div>
+                        <div class="counter-card">
+                            <h3 class="counter-num" data-target="50000" data-suffix="+">0</h3>
+                            <span class="counter-label">Happy Customers</span>
+                        </div>
+                        <div class="counter-card">
+                            <h3 class="counter-num" data-target="1200000" data-suffix="+">0</h3>
+                            <span class="counter-label">Coffee Beans Brewed</span>
+                        </div>
+                        <div class="counter-card">
+                            <h3 class="counter-num" data-target="4.9" data-decimals="1" data-suffix="★">0</h3>
+                            <span class="counter-label">Google Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             SECTION 3: SIGNATURE DRINKS
+             =================================================================== -->
+        <section class="section signature-section" id="signature">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tag">// HOUSE SPECIALTIES</span>
+                    <h2 class="section-title">SIGNATURE CREATIONS</h2>
+                    <p class="section-subtitle">Meticulously layered, balanced, and prepared by our master baristas.</p>
+                </div>
+
+                <div class="grid grid-3 drinks-grid">
+                    <!-- Drink 1 (Featured) -->
+                    <div class="drink-card featured reveal-up">
+                        <div class="featured-tag">MOST POPULAR</div>
+                        <div class="drink-img-box">
+                            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=80" alt="Antigravity Iced Latte" loading="lazy">
+                        </div>
+                        <div class="drink-content">
+                            <div class="drink-header">
+                                <h3>Antigravity Iced Latte</h3>
+                                <span class="drink-price">$7.50</span>
+                            </div>
+                            <p>Double shot Ethiopian Yirgacheffe floating over nitrogen-aerated oat cloud milk & 40mm crystal ice.</p>
+                            <button class="btn btn-outline btn-block btn-order">Order Signature</button>
+                        </div>
+                    </div>
+
+                    <!-- Drink 2 -->
+                    <div class="drink-card reveal-up" style="animation-delay: 0.1s;">
+                        <div class="drink-img-box">
+                            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80" alt="Obsidian Cold Brew" loading="lazy">
+                        </div>
+                        <div class="drink-content">
+                            <div class="drink-header">
+                                <h3>Obsidian Cold Brew</h3>
+                                <span class="drink-price">$6.80</span>
+                            </div>
+                            <p>18-hour cold drip extraction using high-altitude Colombian beans with subtle jasmine & dark chocolate notes.</p>
+                            <button class="btn btn-outline btn-block btn-order">Order Signature</button>
+                        </div>
+                    </div>
+
+                    <!-- Drink 3 -->
+                    <div class="drink-card reveal-up" style="animation-delay: 0.2s;">
+                        <div class="drink-img-box">
+                            <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=800&q=80" alt="Smoked Caramel Macchiato" loading="lazy">
+                        </div>
+                        <div class="drink-content">
+                            <div class="drink-header">
+                                <h3>Smoked Caramel Macchiato</h3>
+                                <span class="drink-price">$8.20</span>
+                            </div>
+                            <p>Artisanal espresso drizzled with house-smoked sea salt caramel and velvety steamed micro-foam.</p>
+                            <button class="btn btn-outline btn-block btn-order">Order Signature</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             SECTION 4: OUR PROCESS (HORIZONTAL / STEP TIMELINE)
+             =================================================================== -->
+        <section class="section process-section" id="process">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// BEAN TO CUP</span>
+                    <h2 class="section-title">OUR 5-STEP ARTISAN PROCESS</h2>
+                </div>
+
+                <div class="process-timeline">
+                    <!-- Step 1 -->
+                    <div class="process-step reveal-up">
+                        <div class="step-num">01</div>
+                        <h3>Hand-Picked Beans</h3>
+                        <p>Ethically sourced from high-altitude organic micro-lots in East Africa & Central America.</p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="process-step reveal-up" style="animation-delay: 0.1s;">
+                        <div class="step-num">02</div>
+                        <h3>Artisan Roasting</h3>
+                        <p>Roasting in small 5kg batches to highlight delicate floral and fruit flavor profiles.</p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="process-step reveal-up" style="animation-delay: 0.2s;">
+                        <div class="step-num">03</div>
+                        <h3>Precision Grinding</h3>
+                        <p>Ground on flat-burr grinders calibrated to 10-micron precision right before extraction.</p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="process-step reveal-up" style="animation-delay: 0.3s;">
+                        <div class="step-num">04</div>
+                        <h3>Expert Brewing</h3>
+                        <p>Extracted at exactly 93.5°C and 9 bars of pressure for optimum crema density.</p>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="process-step reveal-up" style="animation-delay: 0.4s;">
+                        <div class="step-num">05</div>
+                        <h3>Served Fresh</h3>
+                        <p>Poured into temperature-controlled glass vessels and delivered with elegance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             SECTION 5: GALLERY & LIGHTBOX
+             =================================================================== -->
+        <section class="section gallery-section" id="gallery">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tag">// VISUAL ATMOSPHERE</span>
+                    <h2 class="section-title">THE AURA EXPERIENCE</h2>
+                </div>
+
+                <div class="masonry-grid">
+                    <div class="masonry-item" data-full="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=80" data-caption="Pour-Over Extraction Ritual">
+                        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=600&q=80" alt="Pour-over coffee" loading="lazy">
+                        <div class="masonry-overlay"><span>🔍 View Ritual</span></div>
+                    </div>
+
+                    <div class="masonry-item" data-full="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80" data-caption="Minimalist Concrete & Wood Roastery Bar">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80" alt="Coffee shop interior" loading="lazy">
+                        <div class="masonry-overlay"><span>🔍 View Interior</span></div>
+                    </div>
+
+                    <div class="masonry-item" data-full="https://images.unsplash.com/photo-1497636577773-f1231844b336?auto=format&fit=crop&w=1200&q=80" data-caption="Single-Origin Arabica Roasted Beans">
+                        <img src="https://images.unsplash.com/photo-1497636577773-f1231844b336?auto=format&fit=crop&w=600&q=80" alt="Roasted coffee beans" loading="lazy">
+                        <div class="masonry-overlay"><span>🔍 View Beans</span></div>
+                    </div>
+
+                    <div class="masonry-item" data-full="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1200&q=80" data-caption="Artisanal Espresso Crema Layering">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" alt="Espresso crema" loading="lazy">
+                        <div class="masonry-overlay"><span>🔍 View Crema</span></div>
+                    </div>
+
+                    <div class="masonry-item" data-full="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80" data-caption="Morning Sun Light in Roastery">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80" alt="Coffee shop morning" loading="lazy">
+                        <div class="masonry-overlay"><span>🔍 View Atmosphere</span></div>
+                    </div>
+
+                    <div class="masonry-item" data-full="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=80" data-caption="Fresh Baked Dark Cocoa Pastries">
+                        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80" alt="Fresh coffee cup" loading="lazy">
+                        <div class="masonry-overlay"><span>🔍 View Pastries</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div class="lightbox-modal" id="lightbox">
+            <button class="lightbox-close" id="lightbox-close">&times;</button>
+            <button class="lightbox-nav lightbox-prev" id="lightbox-prev">&#10094;</button>
+            <div class="lightbox-content">
+                <img id="lightbox-img" src="" alt="Enlarged view">
+                <div class="lightbox-caption" id="lightbox-caption"></div>
+            </div>
+            <button class="lightbox-nav lightbox-next" id="lightbox-next">&#10095;</button>
+        </div>
+
+        <!-- ===================================================================
+             SECTION 6: CUSTOMER REVIEWS (TESTIMONIAL SLIDER)
+             =================================================================== -->
+        <section class="section reviews-section" id="reviews">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tag">// TESTIMONIALS</span>
+                    <h2 class="section-title">WHAT OUR GUESTS SAY</h2>
+                </div>
+
+                <div class="testimonial-slider-container">
+                    <div class="testimonial-track" id="testimonial-track">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="rating-stars">★★★★★</div>
+                            <blockquote class="review-text">"AURA is hands down the most refined coffee experience in the city. The scroll animation on their page got me in, but the Antigravity Iced Latte kept me coming back every morning."</blockquote>
+                            <div class="reviewer-info">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Elena Rostova">
+                                <div>
+                                    <h4>Elena Rostova</h4>
+                                    <span>Architect & Design Director</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide">
+                            <div class="rating-stars">★★★★★</div>
+                            <blockquote class="review-text">"The level of precision in their extraction process is unbelievable. You can taste distinct floral notes in their cold brew that you won't find anywhere else."</blockquote>
+                            <div class="reviewer-info">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Marcus Vance">
+                                <div>
+                                    <h4>Marcus Vance</h4>
+                                    <span>Food & Beverage Critic</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide">
+                            <div class="rating-stars">★★★★★</div>
+                            <blockquote class="review-text">"Minimalist luxury at its finest. The atmosphere is quiet, elegant, and the smoked caramel macchiato is pure perfection."</blockquote>
+                            <div class="reviewer-info">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Sophia Chen">
+                                <div>
+                                    <h4>Sophia Chen</h4>
+                                    <span>Creative Strategist</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slider Controls -->
+                    <div class="slider-controls">
+                        <button class="slider-btn" id="slider-prev">&#10094;</button>
+                        <div class="slider-dots" id="slider-dots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                        <button class="slider-btn" id="slider-next">&#10095;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             SECTION 7: WHY CHOOSE US
+             =================================================================== -->
+        <section class="section why-us-section" id="why-us">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tag">// THE AURA DIFFERENCE</span>
+                    <h2 class="section-title">WHY COFFEE LOVERS CHOOSE US</h2>
+                </div>
+
+                <div class="grid grid-4 feature-grid">
+                    <div class="why-card reveal-up">
+                        <div class="why-icon">🌱</div>
+                        <h3>Fresh Ingredients</h3>
+                        <p>100% organic, fair-trade Arabica beans & house-made oat milk prepared daily.</p>
+                    </div>
+
+                    <div class="why-card reveal-up" style="animation-delay: 0.1s;">
+                        <div class="why-icon">🏆</div>
+                        <h3>Award Winning Coffee</h3>
+                        <p>Voted Top Boutique Roastery 2025 by Global Coffee Culture Magazine.</p>
+                    </div>
+
+                    <div class="why-card reveal-up" style="animation-delay: 0.2s;">
+                        <div class="why-icon">✨</div>
+                        <h3>Cozy Atmosphere</h3>
+                        <p>Serene dark concrete architecture designed for focus and relaxation.</p>
+                    </div>
+
+                    <div class="why-card reveal-up" style="animation-delay: 0.3s;">
+                        <div class="why-icon">📶</div>
+                        <h3>High-Speed Fiber Wi-Fi</h3>
+                        <p>Ultra-fast gigabit internet connection for uninterrupted remote work.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             SECTION 8: MENU PREVIEW (TABBED INTERFACE)
+             =================================================================== -->
+        <section class="section menu-preview-section" id="menu-preview">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tag">// CURATED SELECTION</span>
+                    <h2 class="section-title">FULL MENU PREVIEW</h2>
+                </div>
+
+                <!-- Tabs -->
+                <div class="tab-buttons" id="menu-tabs">
+                    <button class="tab-btn active" data-tab="tab-coffee">Coffee</button>
+                    <button class="tab-btn" data-tab="tab-cold">Cold Drinks</button>
+                    <button class="tab-btn" data-tab="tab-desserts">Desserts</button>
+                    <button class="tab-btn" data-tab="tab-breakfast">Breakfast</button>
+                </div>
+
+                <!-- Tab Contents -->
+                <div class="tab-content-container">
+                    <!-- Tab: Coffee -->
+                    <div class="tab-panel active" id="tab-coffee">
+                        <div class="menu-list-grid">
+                            <div class="menu-line-item">
+                                <div><h4>Espresso Single-Origin</h4><p>Double shot Ethiopian Yirgacheffe</p></div>
+                                <span class="price">$4.50</span>
+                            </div>
+                            <div class="menu-line-item">
+                                <div><h4>Cortado Velvet</h4><p>Equal parts espresso & textured warm oat milk</p></div>
+                                <span class="price">$5.20</span>
+                            </div>
+                            <div class="menu-line-item">
+                                <div><h4>Flat White Reserve</h4><p>Micro-foamed whole milk over ristretto shot</p></div>
+                                <span class="price">$5.80</span>
+                            </div>
+                            <div class="menu-line-item">
+                                <div><h4>Pour-Over V60 Batch</h4><p>Hand-poured single origin filter coffee</p></div>
+                                <span class="price">$6.50</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab: Cold Drinks -->
+                    <div class="tab-panel" id="tab-cold">
+                        <div class="menu-list-grid">
+                            <div class="menu-line-item">
+                                <div><h4>Obsidian Cold Brew</h4><p>18-hour cold drip extraction</p></div>
+                                <span class="price">$6.80</span>
+                            </div>
+                            <div class="menu-line-item">
+                                <div><h4>Iced Antigravity Latte</h4><p>Layered espresso & oat milk cloud</p></div>
+                                <span class="price">$7.50</span>
+                            </div>
+                            <div class="menu-line-item">
+                                <div><h4>Ceremonial Matcha Iced</h4><p>Uji matcha, organic oat milk, ice</p></div>
+                                <span class="price">$7.80</span>
+                            </div>
+                            <div class="menu-line-item">
+                                <div><h4>Sparkling Espresso Tonic</h4><p>Espresso shot, artisanal tonic, rosemary</p></div>
+                                <span class="price">$7.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab: Desserts -->
+                    <div class="tab-panel" id="tab-desserts">
+                        <div class="menu-list-grid">
+                            <div class="menu-line-item">
+                                <div><h4>Dark Cocoa Caramel Tart</h4><p>Smoked sea salt caramel in cocoa crust</p></div>
+                                <span class="price">$6.50</span>
+                            </div>
+                            <div class="menu-line-item">
+                                <div><h4>Affogato Vanilla Bean</h4><p>Artisanal gelato drowned in hot espresso</p></div>
+                                <span class="price">$7.20</span>
+                            </div>
+                            <div class="menu-line-item">
+                                <div><h4>Matcha Financier</h4><p>French almond cake with Uji green tea</p></div>
+                                <span class="price">$5.50</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tab: Breakfast -->
+                    <div class="tab-panel" id="tab-breakfast">
+                        <div class="menu-list-grid">
+                            <div class="menu-line-item">
+                                <div><h4>Avocado Truffle Toast</h4><p>Sourdough, smashed avocado, truffle oil</p></div>
+                                <span class="price">$14.00</span>
+                            </div>
+                            <div class="menu-line-item">
+                                <div><h4>Artisanal Butter Croissant</h4><p>French AOP butter croissant freshly baked</p></div>
+                                <span class="price">$4.80</span>
+                            </div>
+                            <div class="menu-line-item">
+                                <div><h4>Smoked Salmon Bagel</h4><p>Cream cheese, capers, dill on everything bagel</p></div>
+                                <span class="price">$15.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             SECTION 9: INSTAGRAM GRID WITH FULL SECTION VIDEO BACKGROUND
+             =================================================================== -->
+        <section class="section instagram-section" id="instagram">
+            <!-- Full Section Background Video -->
+            <video class="insta-bg-video" src="IG section vid/coffee machine.mp4" autoplay muted loop playsinline></video>
+            <div class="insta-bg-overlay"></div>
+
+            <div class="container relative-z2">
+                <div class="section-header center">
+                    <span class="section-tag">// SOCIAL COMMUNITY</span>
+                    <h2 class="section-title">FOLLOW @AURA.ROASTERS</h2>
+                </div>
+
+                <div class="insta-grid">
+                    <div class="insta-item">
+                        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=500&q=80" alt="Instagram Post 1">
+                        <div class="insta-overlay"><span>❤️ 1,842 &nbsp; 💬 94</span></div>
+                    </div>
+                    <div class="insta-item">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=500&q=80" alt="Instagram Post 2">
+                        <div class="insta-overlay"><span>❤️ 2,310 &nbsp; 💬 142</span></div>
+                    </div>
+                    <div class="insta-item">
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=500&q=80" alt="Instagram Post 3">
+                        <div class="insta-overlay"><span>❤️ 3,420 &nbsp; 💬 210</span></div>
+                    </div>
+                    <div class="insta-item">
+                        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=500&q=80" alt="Instagram Post 4">
+                        <div class="insta-overlay"><span>❤️ 1,290 &nbsp; 💬 88</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             SECTION 10: LOCATION & STORE HOURS
+             =================================================================== -->
+        <section class="section location-section" id="location">
+            <div class="container grid grid-2">
+                <div class="location-details">
+                    <span class="section-tag">// FLAGSHIP LOCATION</span>
+                    <h2 class="section-title">VISIT OUR STUDIO</h2>
+                    <p class="location-desc">Step into our obsidian dark steel and concrete space for a sensory coffee experience.</p>
+
+                    <div class="info-group">
+                        <div class="info-row">
+                            <strong>📍 Address:</strong>
+                            <span>742 Obsidian Way, Minimalist District, CA 90210</span>
+                        </div>
+                        <div class="info-row">
+                            <strong>⏰ Hours:</strong>
+                            <span>Mon – Fri: 07:00 AM – 08:00 PM<br>Sat – Sun: 08:00 AM – 09:00 PM</span>
+                        </div>
+                        <div class="info-row">
+                            <strong>📞 Phone:</strong>
+                            <span>+1 (555) 839-2041</span>
+                        </div>
+                        <div class="info-row">
+                            <strong>✉️ Email:</strong>
+                            <span>concierge@auracoffee.design</span>
+                        </div>
+                    </div>
+
+                    <a href="https://maps.google.com" target="_blank" class="btn btn-primary" style="margin-top: 2rem;">
+                        Get Directions <span>🗺️</span>
+                    </a>
+                </div>
+
+                <!-- Mock Map Box -->
+                <div class="map-box">
+                    <div class="map-pin">⦿ AURA FLAGSHIP</div>
+                    <div class="map-bg"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================
+             SECTION 11: CONTACT & INQUIRIES
+             =================================================================== -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="contact-card">
+                    <div class="section-header center">
+                        <span class="section-tag">// GET IN TOUCH</span>
+                        <h2 class="section-title">RESERVE A TASTING TABLE</h2>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="c-name">Your Full Name</label>
+                                <input type="text" id="c-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="c-email">Email Address</label>
+                                <input type="email" id="c-email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="c-phone">Phone Number (Optional)</label>
+                            <input type="tel" id="c-phone" placeholder="+1 (555) 000-0000">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="c-message">Special Requests / Message</label>
+                            <textarea id="c-message" rows="4" placeholder="Tell us about your tasting reservation or inquiry..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Submit Reservation Request</button>
+                    </form>
+
+                    <div class="contact-success" id="contact-success">
+                        <span class="success-icon">✓</span>
+                        <h3>Reservation Received</h3>
+                        <p>Thank you! Our concierge team will confirm your reservation shortly via email.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand">
+                <a href="#" class="brand-logo">⦿ AURA</a>
+                <p>Crafting luxury coffee experiences through precision roasting and zero-G cold extraction.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>NAVIGATION</h4>
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#signature">Signatures</a>
+                <a href="#process">Process</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>EXPERIENCE</h4>
+                <a href="#gallery">Gallery</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#location">Visit Us</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-col newsletter">
+                <h4>JOIN THE RESERVE</h4>
+                <p>Receive rare micro-lot coffee drops and private event invitations.</p>
+                <form class="footer-newsletter-form" id="footer-newsletter">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">→</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom container">
+            <p>© 2026 AURA Coffee Roasters. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
